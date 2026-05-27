@@ -1,0 +1,347 @@
+<div align="center">
+<h1><kbd>🧩 AndroidAnimations</kbd></h1>
+An extension for MIT App Inventor 2.<br>
+AndroidAnimations Extension by daimajia - Provides 63 beautiful animation effects for any App Inventor component. Categories: Attention, Bounce, Fade, Flip, Rotate, Slide, Zoom, Special. Includes full event callbacks (Start, End, Cancel, Repeat). Developed by TechHamara using Fast.
+</div>
+
+## 📝 Specifications
+* **
+📦 **Package:** io.th.androidanimations
+💾 **Size:** 110.91 KB
+⚙️ **Version:** 1.0
+📱 **Minimum API Level:** 14
+📅 **Updated On:** [date=2026-05-27 timezone="Asia/Calcutta"]
+💻 **Built & documented using:** [FAST](https://community.appinventor.mit.edu/t/fast-an-efficient-way-to-build-extensions/129103?u=jewel)
+
+## <kbd>Events:</kbd>
+**AndroidAnimations** has total 8 events.
+
+### AnimationPaused
+Triggered when an animation is paused.
+
+| Parameter | Type
+| - | - |
+| technique | text
+
+### AnimationResumed
+Triggered when an animation is resumed.
+
+| Parameter | Type
+| - | - |
+| technique | text
+
+### AnimationStarted
+Triggered when an animation starts playing.
+
+| Parameter | Type
+| - | - |
+| technique | text
+
+### AnimationEnded
+Triggered when an animation completes successfully.
+
+| Parameter | Type
+| - | - |
+| technique | text
+
+### AnimationCancelled
+Triggered when an animation is cancelled.
+
+| Parameter | Type
+| - | - |
+| technique | text
+
+### AnimationRepeated
+Triggered when an animation repeats.
+
+| Parameter | Type
+| - | - |
+| technique | text
+
+### AnimationChainComplete
+Triggered when an animation chain completes all steps.
+
+### AnimationFailed
+Triggered when an animation fails with an error.
+
+| Parameter | Type
+| - | - |
+| errorMessage | text
+
+## <kbd>Methods:</kbd>
+**AndroidAnimations** has total 17 methods.
+
+### AnimateComponent
+Apply an animation to a component. Technique: name of animation (e.g., Tada, Bounce, FadeIn). Duration: in milliseconds. Repeat: 0=none, -1=infinite.
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | Technique <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+
+* Enums for **Technique**: `Flash`, `Pulse`, `RubberBand`, `Shake`, `Swing`, `Wobble`, `Bounce`, `Tada`, `StandUp`, `Wave`, `Hinge`, `RollIn`, `RollOut`, `Landing`, `TakingOff`, `DropOut`, `BounceIn`, `BounceInDown`, `BounceInLeft`, `BounceInRight`, `BounceInUp`, `FadeIn`, `FadeInUp`, `FadeInDown`, `FadeInLeft`, `FadeInRight`, `FadeOut`, `FadeOutDown`, `FadeOutLeft`, `FadeOutRight`, `FadeOutUp`, `FlipInX`, `FlipOutX`, `FlipInY`, `FlipOutY`, `RotateIn`, `RotateInDownLeft`, `RotateInDownRight`, `RotateInUpLeft`, `RotateInUpRight`, `RotateOut`, `RotateOutDownLeft`, `RotateOutDownRight`, `RotateOutUpLeft`, `RotateOutUpRight`, `SlideInLeft`, `SlideInRight`, `SlideInUp`, `SlideInDown`, `SlideOutLeft`, `SlideOutRight`, `SlideOutUp`, `SlideOutDown`, `ZoomIn`, `ZoomInDown`, `ZoomInLeft`, `ZoomInRight`, `ZoomInUp`, `ZoomOut`, `ZoomOutDown`, `ZoomOutLeft`, `ZoomOutRight`, `ZoomOutUp`, `Anticipate`, `Overshoot`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+
+### AnimateSimple
+Apply animation using default settings.
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | Technique <small><mark>(helper blocks)</mark></small>
+
+* Enums for **Technique**: `Flash`, `Pulse`, `RubberBand`, `Shake`, `Swing`, `Wobble`, `Bounce`, `Tada`, `StandUp`, `Wave`, `Hinge`, `RollIn`, `RollOut`, `Landing`, `TakingOff`, `DropOut`, `BounceIn`, `BounceInDown`, `BounceInLeft`, `BounceInRight`, `BounceInUp`, `FadeIn`, `FadeInUp`, `FadeInDown`, `FadeInLeft`, `FadeInRight`, `FadeOut`, `FadeOutDown`, `FadeOutLeft`, `FadeOutRight`, `FadeOutUp`, `FlipInX`, `FlipOutX`, `FlipInY`, `FlipOutY`, `RotateIn`, `RotateInDownLeft`, `RotateInDownRight`, `RotateInUpLeft`, `RotateInUpRight`, `RotateOut`, `RotateOutDownLeft`, `RotateOutDownRight`, `RotateOutUpLeft`, `RotateOutUpRight`, `SlideInLeft`, `SlideInRight`, `SlideInUp`, `SlideInDown`, `SlideOutLeft`, `SlideOutRight`, `SlideOutUp`, `SlideOutDown`, `ZoomIn`, `ZoomInDown`, `ZoomInLeft`, `ZoomInRight`, `ZoomInUp`, `ZoomOut`, `ZoomOutDown`, `ZoomOutLeft`, `ZoomOutRight`, `ZoomOutUp`, `Anticipate`, `Overshoot`
+
+### AnimateAdvanced
+Apply animation with full advanced control. RepeatMode: 1=Restart, 2=Reverse. Interpolator: AccelerateDecelerate, Accelerate, Decelerate, Linear, Bounce, Anticipate, Overshoot, AnticipateOvershoot. PivotX/PivotY: use -1 for center pivot.
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | Technique <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+| delay | number
+| pivotX | number
+| pivotY | number
+| repeatMode | RepeatMode <small><mark>(helper blocks)</mark></small>
+| interpolatorName | InterpolatorType <small><mark>(helper blocks)</mark></small>
+
+* Enums for **Technique**: `Flash`, `Pulse`, `RubberBand`, `Shake`, `Swing`, `Wobble`, `Bounce`, `Tada`, `StandUp`, `Wave`, `Hinge`, `RollIn`, `RollOut`, `Landing`, `TakingOff`, `DropOut`, `BounceIn`, `BounceInDown`, `BounceInLeft`, `BounceInRight`, `BounceInUp`, `FadeIn`, `FadeInUp`, `FadeInDown`, `FadeInLeft`, `FadeInRight`, `FadeOut`, `FadeOutDown`, `FadeOutLeft`, `FadeOutRight`, `FadeOutUp`, `FlipInX`, `FlipOutX`, `FlipInY`, `FlipOutY`, `RotateIn`, `RotateInDownLeft`, `RotateInDownRight`, `RotateInUpLeft`, `RotateInUpRight`, `RotateOut`, `RotateOutDownLeft`, `RotateOutDownRight`, `RotateOutUpLeft`, `RotateOutUpRight`, `SlideInLeft`, `SlideInRight`, `SlideInUp`, `SlideInDown`, `SlideOutLeft`, `SlideOutRight`, `SlideOutUp`, `SlideOutDown`, `ZoomIn`, `ZoomInDown`, `ZoomInLeft`, `ZoomInRight`, `ZoomInUp`, `ZoomOut`, `ZoomOutDown`, `ZoomOutLeft`, `ZoomOutRight`, `ZoomOutUp`, `Anticipate`, `Overshoot`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+* Enums for **RepeatMode**: `Restart`, `Reverse`
+* Enums for **InterpolatorType**: `AccelerateDecelerate`, `Accelerate`, `Decelerate`, `Linear`, `Bounce`, `Anticipate`, `Overshoot`, `AnticipateOvershoot`
+
+### Attention
+Apply an Attention animation (Flash, Pulse, RubberBand, Shake, Swing, Wobble, Bounce, Tada, StandUp, Wave).
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | Attention <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+
+* Enums for **Attention**: `Flash`, `Pulse`, `Tada`, `StandUp`, `Wobble`, `Bounce`, `Swing`, `Shake`, `RubberBand`, `Wave`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+
+### BounceIn
+Apply a BounceIn animation (BounceIn, BounceInDown, BounceInLeft, BounceInRight, BounceInUp).
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | BounceType <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+
+* Enums for **BounceType**: `BounceIn`, `BounceInDown`, `BounceInLeft`, `BounceInRight`, `BounceInUp`, `Bounce`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+
+### Fade
+Apply a Fade animation (FadeIn, FadeInUp, FadeInDown, FadeInLeft, FadeInRight, FadeOut, FadeOutDown, FadeOutLeft, FadeOutRight, FadeOutUp).
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | FadeType <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+
+* Enums for **FadeType**: `FadeIn`, `FadeInDown`, `FadeInLeft`, `FadeInRight`, `FadeInUp`, `FadeOut`, `FadeOutDown`, `FadeOutLeft`, `FadeOutRight`, `FadeOutUp`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+
+### Flip
+Apply a Flip animation (FlipInX, FlipOutX, FlipInY, FlipOutY).
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | FlipType <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+
+* Enums for **FlipType**: `FlipInX`, `FlipInY`, `FlipOutX`, `FlipOutY`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+
+### Rotate
+Apply a Rotate animation (RotateIn, RotateInDownLeft, RotateInDownRight, RotateInUpLeft, RotateInUpRight, RotateOut, RotateOutDownLeft, RotateOutDownRight, RotateOutUpLeft, RotateOutUpRight).
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | RotateType <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+
+* Enums for **RotateType**: `RotateIn`, `RotateInDownLeft`, `RotateInDownRight`, `RotateInUpLeft`, `RotateInUpRight`, `RotateOut`, `RotateOutDownLeft`, `RotateOutDownRight`, `RotateOutUpLeft`, `RotateOutUpRight`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+
+### Slide
+Apply a Slide animation (SlideInLeft, SlideInRight, SlideInUp, SlideInDown, SlideOutLeft, SlideOutRight, SlideOutUp, SlideOutDown).
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | SlideType <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+
+* Enums for **SlideType**: `SlideInLeft`, `SlideInRight`, `SlideInUp`, `SlideInDown`, `SlideOutLeft`, `SlideOutRight`, `SlideOutUp`, `SlideOutDown`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+
+### ZoomIn
+Apply a ZoomIn animation (ZoomIn, ZoomInDown, ZoomInLeft, ZoomInRight, ZoomInUp).
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | ZoomInType <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+
+* Enums for **ZoomInType**: `ZoomIn`, `ZoomInDown`, `ZoomInLeft`, `ZoomInRight`, `ZoomInUp`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+
+### ZoomOut
+Apply a ZoomOut animation (ZoomOut, ZoomOutDown, ZoomOutLeft, ZoomOutRight, ZoomOutUp).
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | ZoomOutType <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+
+* Enums for **ZoomOutType**: `ZoomOut`, `ZoomOutDown`, `ZoomOutLeft`, `ZoomOutRight`, `ZoomOutUp`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+
+### Special
+Apply a Special animation (Hinge, RollIn, RollOut, Landing, TakingOff, DropOut).
+
+| Parameter | Type
+| - | - |
+| component | component
+| technique | SpecialType <small><mark>(helper blocks)</mark></small>
+| duration | number
+| repeat | Repeat <small><mark>(helper blocks)</mark></small>
+
+* Enums for **SpecialType**: `Hinge`, `RollIn`, `RollOut`, `Landing`, `TakingOff`, `DropOut`
+* Enums for **Repeat**: `noRepeat`, `infinite`
+
+### ChainAnimations
+Play multiple animations in sequence. Pass a list of technique names and they will execute one after another on the same component.
+
+| Parameter | Type
+| - | - |
+| component | component
+| techniqueList | list
+| eachDuration | number
+
+### IsAnimationRunning
+Check if an animation is currently running.
+
+* Return type: `boolean`
+
+### IsAnimationStarted
+Check if the current animation has started.
+
+* Return type: `boolean`
+
+### GetAllTechniques
+Get list of all available animation technique names.
+
+* Return type: `list`
+
+### GetTechniquesByCategory
+Get techniques by category. Categories: Attention, Special, BounceIn, Fade, Flip, Rotate, Slide, ZoomIn, ZoomOut.
+
+* Return type: `list`
+
+| Parameter | Type
+| - | - |
+| category | text
+
+## <kbd>Designer:</kbd>
+**AndroidAnimations** has total 3 designer properties.
+
+### DefaultDuration
+
+* Input type: `non_negative_integer`
+* Default value: `1000`
+
+### DefaultRepeat
+
+* Input type: `integer`
+* Default value: `0`
+
+### DefaultDelay
+
+* Input type: `non_negative_integer`
+* Default value: `0`
+
+## <kbd>Setters:</kbd>
+**AndroidAnimations** has total 7 setter properties.
+
+### DefaultDuration
+Default animation duration in milliseconds.
+
+* Input type: `number`
+
+### DefaultRepeat
+Default repeat count. 0 = no repeat, -1 = infinite.
+
+* Input type: `number`
+* Helper type: `Repeat`
+* Helper enums: `noRepeat`, `infinite`
+
+### DefaultDelay
+Default animation delay in milliseconds before starting.
+
+* Input type: `number`
+
+### StopAnimation
+Stop the currently running animation. Reset: true restores the view to original state.
+
+* Input type: `boolean`
+
+### PauseAnimations
+Pause all animations on a component view.
+
+* Input type: `component`
+
+### ResumeAnimations
+Resume paused animations on a component view.
+
+* Input type: `component`
+
+### ClearAnimation
+Clear all animations on a component view and restore its original state.
+
+* Input type: `component`
+
+## <kbd>Getters:</kbd>
+**AndroidAnimations** has total 4 getter properties.
+
+### DefaultDuration
+Default animation duration in milliseconds.
+
+* Return type: `number`
+
+### DefaultRepeat
+Default repeat count. 0 = no repeat, -1 = infinite.
+
+* Return type: `number`
+
+### DefaultDelay
+Default animation delay in milliseconds before starting.
+
+* Return type: `number`
+
+### CurrentTechnique
+Get the name of the last played animation technique.
+
+* Return type: `text`
+
